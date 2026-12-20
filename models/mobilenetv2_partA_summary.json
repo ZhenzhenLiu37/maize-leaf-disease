@@ -1,0 +1,25 @@
+{
+  "config": {
+    "mode": "partA",
+    "epochs": 15,
+    "batch_size": 32,
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "seed": 42,
+    "num_workers": 0,
+    "eval_test": false
+  },
+  "train_images": 1887,
+  "best_epoch": 11,
+  "validation": {
+    "accuracy": 0.9826989619377162,
+    "macro_f1": 0.9753202878202878,
+    "per_class_recall": {
+      "Gray Leaf Spot": 0.935064935064935,
+      "Common Rust": 1.0,
+      "Northern Leaf Blight": 0.9662162162162162,
+      "Healthy": 1.0
+    }
+  },
+  "train_minutes": 9.3
+}

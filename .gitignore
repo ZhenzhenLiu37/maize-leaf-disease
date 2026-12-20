@@ -1,0 +1,44 @@
+# ── Python ──────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# ── Virtual environment ──────────────────────────────
+.venv/
+venv/
+env/
+
+# ── ML artifacts (reproducible, regenerable) ─────────
+*.pt
+*.pth
+*.onnx
+*.joblib
+*.npy
+*.npz
+
+# ── Raw dataset (redistribution not desired) ─────────
+data/raw/
+
+# ── Processed features & per-experiment runs ─────────
+data/processed/features/
+data/processed/ga_*/
+data/processed_fz/features/
+data/processed_fz/ga_*/
+data/processed_ft/features/
+data/processed_ft/ga_*/
+
+# ── OS / IDE ────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ── Jupyter ──────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── Misc local ───────────────────────────────────────
+reports/
+*.log

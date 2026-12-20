@@ -1,0 +1,11 @@
+{
+  "hybrid_source_experiment": "ft_t32_ga_s45",
+  "hybrid_selected_features": 26,
+  "hybrid_validation_accuracy": 0.9809688581314879,
+  "class_names": [
+    "Gray Leaf Spot",
+    "Common Rust",
+    "Northern Leaf Blight",
+    "Healthy"
+  ]
+}
